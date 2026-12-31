@@ -7,7 +7,7 @@ requires-python = ">=3.12"
 license = "Apache-2.0"
 license-files = ["LICENSE"]
 dependencies = [
-    "google-adk==2.2.0",
+    "google-adk==2.5.0",
     "google-auth[requests]==2.62.0",
     "google-genai==2.20.0",
     "mcp==1.30.0",
